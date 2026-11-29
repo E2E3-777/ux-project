@@ -29,7 +29,7 @@
 
 ---
 
-### 4. HolJár (Old Version — Initial HTML MVP)
+### 4. HolJár (Old Version)
 - **Link:** https://oldhol.netlify.app/
 - **What I take from it:** The core real-time map tracking and crowdsourced vehicle condition concept that already proved useful.
 - **What I would avoid:** The early HTML-style top bar layout felt outdated, cluttered, and had small text that was hard to read quickly at a stop a pain point confirmed by feedback from people around me.

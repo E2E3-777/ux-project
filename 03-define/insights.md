@@ -7,7 +7,7 @@ so the design must display live crowding, seat availability, and cabin comfort s
 
 ## Insight 2: Physical comfort, air quality, and seating are safety and health needs, not just preferences
 We saw that extreme crowding, stuffy air, and lack of seating cause passengers to skip vehicles or suffer physical discomfort (3 of 3 participants: P1, P2, P3)
-because high passenger density during peak hours degrades cabin air quality and creates physical strain—especially for passengers with injuries, bulky bags, or fatigue
+because high passenger density during peak hours degrades cabin air quality and creates physical strain especially for passengers with injuries, bulky bags, or fatigue
 so the design must highlight seat availability, air quality, temperature, and noise levels using clear icons and high-contrast text rather than relying on color alone.
 
 ## Insight 3: One-handed, distraction-free simplicity is essential for both checking and reporting

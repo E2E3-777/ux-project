@@ -22,5 +22,5 @@
 - **Connectivity:** Standard 4G/5G mobile data (intermittent underground in metro stations).
 
 ## Real quotes
-- *"Sometimes I end up late to class because of overcrowding—if I knew beforehand, I would choose between taking the metro first or taking the bus."* (P2)
-- *"I do not want to spend minutes digging through menus when I am tired—I just want to see at a glance which option is calmer and less packed."* (P3)
+- *"Sometimes I end up late to class because of overcrowding if I knew beforehand, I would choose between taking the metro first or taking the bus."* (P2)
+- *"I do not want to spend minutes digging through menus when I am tired I just want to see at a glance which option is calmer and less packed."* (P3)
