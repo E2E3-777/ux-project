@@ -4,9 +4,17 @@
 
 <h1 align="center">HolJár: Real-time cabin comfort & crowding reports for Budapest transit</h1>
 
+<p align="center">
+  <a href="https://holjar.hu"><img src="https://img.shields.io/badge/Live_MVP-holjar.hu-f5b800?style=flat-square&logoColor=black" alt="Live MVP" /></a>
+  <img src="https://img.shields.io/badge/Platform-Responsive_Web-1f2937?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Course-UX_Design_Studies_I-374151?style=flat-square" alt="Course" />
+</p>
+
 **Student:** Ege Rakunt
 
 **Platform:** Responsive web (phone and desktop)
+
+**Live MVP:** https://holjar.hu
 
 **Figma design file:** <link, "anyone with the link can view">
 
@@ -14,8 +22,25 @@
 
 **Prototype:** <link, from step 6>
 
+---
+
 ## The idea in one sentence
 HolJár helps Budapest public transit commuters to check and report real-time cabin conditions (temperature, cleanliness, noise, and seat availability) when deciding which incoming vehicle to board.
+
+---
+
+## Quick Navigation
+
+| Step | Topic | Quick Links | Status |
+| :--- | :--- | :--- | :---: |
+| **Step 1** | Idea & References | [Idea](01-idea/idea.md) · [References](01-idea/references.md) | Done |
+| **Step 2** | Benchmark & Interviews | [Benchmark](02-research/benchmark.md) · [Interviews](02-research/interviews.md) | Next |
+| **Step 3** | Insights, Persona & Journey | `03-insights/` | Planned |
+| **Step 4** | Concept, Sitemap & Flow | `04-structure/` | Planned |
+| **Step 5** | UI Kit, Screens & Review | `05-ui-kit/` | Planned |
+| **Step 6** | Prototype, Test & Case Study | `06-prototype/` | Planned |
+
+---
 
 ## Status
 - [x] Step 1: Idea and references (due: session 2)
@@ -24,6 +49,8 @@ HolJár helps Budapest public transit commuters to check and report real-time ca
 - [ ] Step 4: Concept, sitemap, user flow, wireframes (due: session 5)
 - [ ] Step 5: UI kit, screens, heuristic review (due: session 6)
 - [ ] Step 6: Prototype, test, case study (due: final review)
+
+---
 
 ## AI use (whole project)
 - Step 1: Used Gemini to structure the project files (`idea.md`, `references.md`, `README.md`) according to the course template and organize reference categories; all product ideas, user observations, and final decisions are my own.
