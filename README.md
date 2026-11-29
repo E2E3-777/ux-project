@@ -32,10 +32,10 @@ HolJár helps Budapest public transit commuters to check and report real-time ca
 ## Quick Navigation
 
 | Step | Topic | Quick Links | Status |
-| :--- | :--- | :--- | :---: |
+| :--- | :--- | :--- | :--- |
 | **Step 1** | Idea & References | [Idea](01-idea/idea.md) · [References](01-idea/references.md) | Done |
-| **Step 2** | Benchmark & Interviews | [Benchmark](02-research/benchmark.md) · [Interviews](02-research/interviews.md) | Next |
-| **Step 3** | Insights, Persona & Journey | `03-insights/` | Planned |
+| **Step 2** | Benchmark & Interviews | [Benchmark](02-research/benchmark.md) · [Guide](02-research/interview-guide.md) · [P1](02-research/interviews/P1.md) · [P2](02-research/interviews/P2.md) · [P3](02-research/interviews/P3.md) | In Progress |
+| **Step 3** | Insights, Persona & Journey | [Insights](03-define/insights.md) · [Persona](03-define/persona.md) · [Journey Map](03-define/journey-map.md) · [Problem](03-define/problem.md) | In Progress |
 | **Step 4** | Concept, Sitemap & Flow | `04-structure/` | Planned |
 | **Step 5** | UI Kit, Screens & Review | `05-ui-kit/` | Planned |
 | **Step 6** | Prototype, Test & Case Study | `06-prototype/` | Planned |
