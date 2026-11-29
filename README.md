@@ -5,7 +5,7 @@
 <h1 align="center">HolJár: Real-time cabin comfort & crowding reports for Budapest transit</h1>
 
 <p align="center">
-  <a href="https://holjar.hu"><img src="https://img.shields.io/badge/Live_MVP-holjar.hu-f5b800?style=flat-square&logoColor=black" alt="Live MVP" /></a>
+  <a href="https://holjar.hu"><img src="https://img.shields.io/badge/Live_Site-holjar.hu-f5b800?style=flat-square&logoColor=black" alt="Live Site" /></a>
   <img src="https://img.shields.io/badge/Platform-Responsive_Web-1f2937?style=flat-square" alt="Platform" />
   <img src="https://img.shields.io/badge/Course-UX_Design_Studies_I-374151?style=flat-square" alt="Course" />
 </p>
@@ -14,7 +14,7 @@
 
 **Platform:** Responsive web (phone and desktop)
 
-**Live MVP:** https://holjar.hu
+**Live site (v1):** https://holjar.hu
 
 **Figma design file:** <link, "anyone with the link can view">
 
