@@ -1,3 +1,5 @@
+# UX Design Project
+
 <p align="center">
   <img src="logo.png" alt="HolJár Logo" width="120" />
 </p>
