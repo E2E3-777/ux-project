@@ -14,7 +14,7 @@
 
 **Platform:** Responsive web (phone and desktop)
 
-**Live site (v1):** https://holjar.hu
+**Live site:** https://holjar.hu
 
 **Figma design file:** <NULL>
 
