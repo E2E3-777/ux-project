@@ -20,7 +20,7 @@
 
 **First Design Website** https://oldhol.netlify.app/
 
-**Figma design file:** <NULL>
+**Figma design file:** <a href="https://www.figma.com/design/dZ1QQIOLTHkbayzy68wn44/Untitled?node-id=0-1&t=w3MYFdQvNwaAiDYc-1">Figma Design Link</a>
 
 **FigJam research board:** <a href="https://www.figma.com/board/itGLTK44AoYk2jlJdcvqgG/Untitled?node-id=0-1&t=FGA4Rp2nf57KSLhG-1">FigJam Link</a>
 
