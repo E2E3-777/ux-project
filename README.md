@@ -16,9 +16,9 @@
 
 **Live site (v1):** https://holjar.hu
 
-**Figma design file:** <link, "anyone with the link can view">
+**Figma design file:** <NULL>
 
-**FigJam research board:** https://www.figma.com/board/itGLTK44AoYk2jlJdcvqgG/Untitled?node-id=0-1&t=FGA4Rp2nf57KSLhG-1
+**FigJam research board:** <a href="https://www.figma.com/board/itGLTK44AoYk2jlJdcvqgG/Untitled?node-id=0-1&t=FGA4Rp2nf57KSLhG-1">FigJam Link</a>
 
 **Prototype:** <link, from step 6>
 
