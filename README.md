@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://holjar.hu"><img src="https://img.shields.io/badge/Live_Site-holjar.hu-f5b800?style=flat-square&logoColor=black" alt="Live Site" /></a>
   <img src="https://img.shields.io/badge/Platform-Responsive_Web-1f2937?style=flat-square" alt="Platform" />
-  <img src="https://img.shields.io/badge/Course-UX_Design_Studies_I-374151?style=flat-square" alt="Course" />
+  <img src="https://img.shields.io/badge/Course-UX_Design374151?style=flat-square" alt="Course" />
 </p>
 
 **Student:** Ege Rakunt
@@ -56,3 +56,5 @@ HolJár helps Budapest public transit commuters to check and report real-time ca
 
 ## AI use (whole project)
 - Step 1: Used Gemini to structure the project files (`idea.md`, `references.md`, `README.md`) according to the course template and organize reference categories; all product ideas, user observations, and final decisions are my own.
+
+- Step 2 & 3: Used Gemini to organize the research and definition files (`02-research/` and `03-define/`) according to the repository structure; all benchmark analyses, user interviews, insights, persona, journey map, and problem definitions are my own.
