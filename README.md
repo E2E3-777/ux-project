@@ -18,7 +18,7 @@
 
 **Figma design file:** <link, "anyone with the link can view">
 
-**FigJam research board:** <link, "anyone with the link can view">
+**FigJam research board:** https://www.figma.com/board/itGLTK44AoYk2jlJdcvqgG/Untitled?node-id=0-1&t=FGA4Rp2nf57KSLhG-1
 
 **Prototype:** <link, from step 6>
 
