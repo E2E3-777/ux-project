@@ -16,6 +16,8 @@
 
 **Live site:** https://holjar.hu
 
+**First Design** https://oldhol.netlify.app/
+
 **Figma design file:** <NULL>
 
 **FigJam research board:** <a href="https://www.figma.com/board/itGLTK44AoYk2jlJdcvqgG/Untitled?node-id=0-1&t=FGA4Rp2nf57KSLhG-1">FigJam Link</a>
