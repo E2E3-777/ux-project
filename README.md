@@ -57,7 +57,4 @@ HolJár helps Budapest public transit commuters to check and report real-time ca
 ---
 
 ## AI use (whole project)
-- **Step 1:** Used Gemini to structure the project files (`idea.md`, `references.md`, `README.md`) according to the course template and organize reference categories; all product ideas, user observations, and final decisions are my own.
-- **Step 2 & 3:** Used Gemini to organize the research and definition files (`02-research/` and `03-define/`) according to the repository structure; all benchmark analyses, user interviews, insights, persona, journey map, and problem definitions are my own.
-- **Step 4:** Used Gemini to format the structure documentation (`concept.md`, `sitemap.md`, `user-flow.md`, `wireframes.md`) and organize the FigJam board layout; all UX improvements, technical transit constraints, and annotated screen designs are my own.
-- **Step 5 & 6:** Used Gemini to structure the UI system documentation (`ui-kit.md`, `screens.md`, `heuristic-review.md`), usability test summary (`usability-test.md`), and final case study (`case-study.md`); all visual design decisions, live `holjar.hu` implementation, Figma UI kit & interactive prototype, and commuter test sessions are my own.
+Used Gemini throughout the project strictly as a formatting and structuring assistant to organize the repository Markdown files according to the course template. All product ideas, user interviews, UX insights, live web development (`holjar.hu`), Figma UI kit/prototyping, and usability testing were conducted by me.
